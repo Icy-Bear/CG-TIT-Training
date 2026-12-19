@@ -4,8 +4,9 @@
 
 |  #  | Problem                                                                                                       | Solution File                                  |
 | :-: | :------------------------------------------------------------------------------------------------------------ | :--------------------------------------------- |
-|  5  | [Three-Factor Loan Approval Risk Tier Screener](#5-three-factor-loan-approval-risk-tier-screener)             | [`LoanApproval.java`](./LoanApproval.java)     |
-|  6  | [Quadratic Equation Roots Nature and Value Finder](#6-quadratic-equation-roots-nature-and-value-finder)       | [`QuadraticRoots.java`](./QuadraticRoots.java) |
+|  5  | [Three-Factor Loan Approval Risk Tier Screener](#5-three-factor-loan-approval-risk-tier-screener)                     | [`LoanApproval.java`](./LoanApproval.java)                 |
+|  6  | [Quadratic Equation Roots Nature and Value Finder](#6-quadratic-equation-roots-nature-and-value-finder)               | [`QuadraticRootsFinder.java`](./QuadraticRootsFinder.java) |
+|  7  | [Hotel Room Tariff With Season, Weekend & Breakfast Rules](#7-hotel-room-tariff-with-season-weekend--breakfast-rules) | [`HotelTariff.java`](./HotelTariff.java)                   |
 
 ---
 
@@ -70,7 +71,40 @@ Root 1: 3.00 | Root 2: 2.00
 
 ### Solution
 
-→ View solution: [`QuadraticRoots.java`](./QuadraticRoots.java)
+→ View solution: [`QuadraticRootsFinder.java`](./QuadraticRootsFinder.java)
+
+---
+
+## 7. Hotel Room Tariff With Season, Weekend & Breakfast Rules
+
+### Problem
+
+**Scenario**  
+At LakeView Resort, room types charge nightly base rates: `'S'` Standard Rs 2500, `'D'` Deluxe Rs 4000, and `'U'` Suite Rs 7000. Peak-season bookings add 25% onto base, weekend nights add Rs 500 per night, and optional breakfast adds Rs 350 per night.  
+Estimate the 3-night total bill for a Peak-season Weekend Deluxe room with breakfast.
+
+1. **Base & Season:** Apply 25% peak uplift directly onto the base nightly rate.
+2. **Per-Night Extras:** Add Rs 500 weekend fee and Rs 350 breakfast fee per night, then multiply by total nights.
+
+**Problem Requirement**  
+Compute total multi-night hotel charges combining room tier, season uplift, weekend fee, and breakfast add-on.
+
+**Sample Input**
+
+```text
+Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
+```
+
+**Sample Output**
+
+```text
+Nightly Rate : Rs 5850.00
+3-Night Total: Rs 17550.00
+```
+
+### Solution
+
+→ View solution: [`HotelTariff.java`](./HotelTariff.java)
 
 ---
 
