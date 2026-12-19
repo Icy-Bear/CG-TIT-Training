@@ -7,6 +7,7 @@
 |  5  | [Three-Factor Loan Approval Risk Tier Screener](#5-three-factor-loan-approval-risk-tier-screener)                     | [`LoanApproval.java`](./LoanApproval.java)                 |
 |  6  | [Quadratic Equation Roots Nature and Value Finder](#6-quadratic-equation-roots-nature-and-value-finder)               | [`QuadraticRootsFinder.java`](./QuadraticRootsFinder.java) |
 |  7  | [Hotel Room Tariff With Season, Weekend & Breakfast Rules](#7-hotel-room-tariff-with-season-weekend--breakfast-rules) | [`HotelTariff.java`](./HotelTariff.java)                   |
+|  8  | [Warehouse Four-Corner Overlap Rectangle Checker](#8-warehouse-four-corner-overlap-rectangle-checker)                   | [`WarehouseOverlap.java`](./WarehouseOverlap.java)         |
 
 ---
 
@@ -105,6 +106,38 @@ Nightly Rate : Rs 5850.00
 ### Solution
 
 → View solution: [`HotelTariff.java`](./HotelTariff.java)
+
+---
+
+## 8. Warehouse Four-Corner Overlap Rectangle Checker
+
+### Problem
+
+**Scenario**  
+At MegaBay Storage, floor planner Sanjay verifies whether two reserved rectangular floor zones overlap on the ground map. Zone 1 spans bottom-left `(0,0)` to top-right `(5,5)`, while Zone 2 spans `(3,3)` to `(8,8)`. Two rectangles fail to overlap only when one sits completely left, right, above, or below the other.  
+Check both zones and also report the overlapping area in square meters if they collide.
+
+1. **Overlap Area:** Compute overlap `width = min(x2, x4) - max(x1, x3)` and `height = min(y2, y4) - max(y1, y3)`.
+2. **Verdict:** Overlap exists when `width > 0` AND `height > 0`.
+
+**Problem Requirement**  
+Detect whether two axis-aligned rectangles overlap and compute the overlap area.
+
+**Sample Input**
+
+```text
+Zone 1: (0,0) to (5,5) | Zone 2: (3,3) to (8,8)
+```
+
+**Sample Output**
+
+```text
+Zones Overlap: Yes | Overlap Area: 4 sq.m
+```
+
+### Solution
+
+→ View solution: [`WarehouseOverlap.java`](./WarehouseOverlap.java)
 
 ---
 
