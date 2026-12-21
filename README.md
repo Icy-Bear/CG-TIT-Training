@@ -6,6 +6,8 @@
 | :-: | :---------------------------------------------------------------------------------------------------- | :--------------------------------------------------- |
 |  9  | [Smart Thermostat Seasonal Energy Mode Selector](#9-smart-thermostat-seasonal-energy-mode-selector) | [`ThermostatMode.java`](./ThermostatMode.java)       |
 | 10  | [Combined Access Rights Checker (View, Edit, Delete)](#10-combined-access-rights-checker-view-edit-delete) | [`AccessRightsChecker.java`](./AccessRightsChecker.java) |
+| 11  | [University Ending Score & Honors Standing Converter](#11-university-ending-score--honors-standing-converter) | [`AcademicStanding.java`](./AcademicStanding.java)       |
+| 12  | [Water Supply Meter Tiered Commercial Bill](#12-water-supply-meter-tiered-commercial-bill)               | [`WaterBill.java`](./WaterBill.java)                     |
 
 ---
 
@@ -70,6 +72,70 @@ Code 5 -> View: Yes | Edit: No | Delete: Yes
 ### Solution
 
 → View solution: [`AccessRightsChecker.java`](./AccessRightsChecker.java)
+
+---
+
+## 11. University Ending Score & Honors Standing Converter
+
+### Problem
+
+**Scenario**  
+At Meridian Institute, ending standing combines 3 numeric subject marks (out of 100) into a percentage, converts percentage to a 10-point score (`percentage / 10.0`), and checks honors: `>= 8.5` earns `'First Division with Distinction'` (only if every single subject mark is `>= 50`), `>= 6.0` earns `'First Division'`, `>= 4.0` earns `'Pass'`, and below `4.0` (or any subject `< 40`) earns `'Fail'`.  
+Evaluate subject marks `92`, `88`, and `90` and display percentage, 10-point score, and ending standing.
+
+1. **Subject Floor:** Any subject strictly below `40` forces `'Fail'` regardless of average.
+2. **Honors Floor:** Distinction requires 10-point score `>= 8.5` AND every subject `>= 50`.
+
+**Problem Requirement**  
+Convert 3 subject marks to percentage, 10-point score, and academic standing obeying subject floors.
+
+**Sample Input**
+
+```text
+Marks: 92, 88, 90
+```
+
+**Sample Output**
+
+```text
+Percentage: 90.00% | Score: 9.00/10 | Standing: First Division with Distinction
+```
+
+### Solution
+
+→ View solution: [`AcademicStanding.java`](./AcademicStanding.java)
+
+---
+
+## 12. Water Supply Meter Tiered Commercial Bill
+
+### Problem
+
+**Scenario**  
+CityWater bills shops in kiloliters: `0–20 kL` @ Rs 15, `21–50 kL` @ Rs 28, above `50 kL` @ Rs 42. Shops using under `15 kL` earn a Rs 100 conservation rebate; shops exceeding `60 kL` pay a 12% water-stress levy on the usage charge.  
+Calculate the bill for a restaurant consuming `65 kL` for the current month.
+
+1. **Progressive Slabs:** First 20 @ Rs 15, next 30 @ Rs 28, remainder @ Rs 42.
+2. **Rebate / Levy:** Under 15 kL deducts Rs 100; above 60 kL adds 12% levy on usage charge.
+
+**Problem Requirement**  
+Compute a commercial water bill across three progressive slabs plus rebate or high-usage levy.
+
+**Sample Input**
+
+```text
+Usage: 65 kL
+```
+
+**Sample Output**
+
+```text
+Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
+```
+
+### Solution
+
+→ View solution: [`WaterBill.java`](./WaterBill.java)
 
 ---
 
