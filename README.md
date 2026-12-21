@@ -1,28 +1,75 @@
-<div align="center">
-  <a href="https://www.bridgelabz.com/">
-    <img src="assets/bridgelabz-logo.png" alt="BridgeLabz" width="240" />
-  </a>
-  <h1>CG-TIT Training — Daily Progress Log</h1>
-  <p>Personal training report &amp; daily practice repo by <strong>Prakhar Shrivastav</strong></p>
-</div>
+# Day 3 — Core Java Practice Problems
+
+[← Back to Main Progress Log](https://github.com/Icy-Bear/CG-TIT-Training/tree/main)
+
+|  #  | Problem                                                                                               | Solution File                                        |
+| :-: | :---------------------------------------------------------------------------------------------------- | :--------------------------------------------------- |
+|  9  | [Smart Thermostat Seasonal Energy Mode Selector](#9-smart-thermostat-seasonal-energy-mode-selector) | [`ThermostatMode.java`](./ThermostatMode.java)       |
+| 10  | [Combined Access Rights Checker (View, Edit, Delete)](#10-combined-access-rights-checker-view-edit-delete) | [`AccessRightsChecker.java`](./AccessRightsChecker.java) |
 
 ---
 
-Hi, I'm **Prakhar Shrivastav**. This repository is where I keep track of everything I work on during the **Capgemini – TIT training program** conducted by **BridgeLabz**.
+## 9. Smart Thermostat Seasonal Energy Mode Selector
 
-Instead of dumping everything into `main`, I'm organizing my work day by day using separate branches. Each day of training gets its own branch (`Day1`, `Day2`, and so on), so it's easy to see what I built and practiced on any given day.
+### Problem
 
-## Daily Progress
+**Scenario**  
+At GreenTower Offices, the facility panel selects an air-conditioning mode from season (`'S'` Summer, `'W'` Winter) and current room temperature in Celsius. In Summer: `> 28 C` triggers `'High Cool'`, `23–28 C` triggers `'Eco Cool'`, `< 23 C` triggers `'Fan Only'`. In Winter: `< 16 C` triggers `'High Heat'`, `16–22 C` triggers `'Eco Heat'`, `> 22 C` triggers `'Fan Only'`.  
+Determine the active mode for Summer at 26 C and display recommended target temperature.
 
-| Day | Branch | What I Worked On |
-| :--- | :--- | :--- |
-| **Day 1** | [`Day1`](https://github.com/Icy-Bear/CG-TIT-Training/tree/Day1) | Core Java problem-solving — Income tax &amp; net take-home calculator ([`Main.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/Main.java)), zone-based shipping tariff calculator ([`Tariff.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/Tariff.java)), next date calculator with leap-year handling ([`NextDate.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/NextDate.java)), and smaller clock-hand angle calculator ([`ClockAngle.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/ClockAngle.java)) |
+1. **Season Choice:** Branch cleanly on `'S'` vs `'W'`.
+2. **Temp Thresholds:** Apply matching cooling/heating bands and display active mode.
 
-## How It's Organized
+**Problem Requirement**  
+Select the thermostat operating mode from season letter and indoor temperature.
 
-- `main` holds this progress index and shared assets.
-- Each training day lives on its own branch (e.g., `Day1`) so every day's code stays clean and isolated.
-- As the training continues, I'll keep updating the table above with links to each new branch.
+**Sample Input**
+
+```text
+Season: 'S' (Summer) | Room Temp: 26 C
+```
+
+**Sample Output**
+
+```text
+Season: Summer | Temp: 26 C -> Mode: Eco Cool
+```
+
+### Solution
+
+→ View solution: [`ThermostatMode.java`](./ThermostatMode.java)
+
+---
+
+## 10. Combined Access Rights Checker (View, Edit, Delete)
+
+### Problem
+
+**Scenario**  
+At ArchiveVault, compact numeric permission masks encode three rights inside one single number: `1` = View, `2` = Edit, and `4` = Delete. For example, permission code `5` combines View (`1`) and Delete (`4`).  
+Test permission code `5` against each right independently using paired number-flag checks and print `Yes`/`No` beside each right.
+
+1. **Flag Weights:** View = 1, Edit = 2, Delete = 4.
+2. **Separate Checks:** Report `Yes` or `No` for View, Edit, and Delete independently.
+
+**Problem Requirement**  
+Decode numeric permission flags (1=View, 2=Edit, 4=Delete) using paired number-flag checks.
+
+**Sample Input**
+
+```text
+Permission Code: 5
+```
+
+**Sample Output**
+
+```text
+Code 5 -> View: Yes | Edit: No | Delete: Yes
+```
+
+### Solution
+
+→ View solution: [`AccessRightsChecker.java`](./AccessRightsChecker.java)
 
 ---
 
