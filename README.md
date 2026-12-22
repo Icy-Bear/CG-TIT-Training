@@ -1,28 +1,76 @@
-<div align="center">
-  <a href="https://www.bridgelabz.com/">
-    <img src="assets/bridgelabz-logo.png" alt="BridgeLabz" width="240" />
-  </a>
-  <h1>CG-TIT Training — Daily Progress Log</h1>
-  <p>Personal training report &amp; daily practice repo by <strong>Prakhar Shrivastav</strong></p>
-</div>
+# Day 4 — Core Java Practice Problems
+
+[← Back to Main Progress Log](https://github.com/Icy-Bear/CG-TIT-Training/tree/main)
+
+|  #  | Problem                                                                                               | Solution File                                |
+| :-: | :---------------------------------------------------------------------------------------------------- | :------------------------------------------- |
+| 13  | [Exact Change Coin & Note Minimum Breakdown](#13-exact-change-coin--note-minimum-breakdown)           | [`ExactChange.java`](./ExactChange.java)     |
+| 14  | [Train Arrival 24-Hour Time Addition With Day Wrap](#14-train-arrival-24-hour-time-addition-with-day-wrap) | [`TrainArrival.java`](./TrainArrival.java)   |
 
 ---
 
-Hi, I'm **Prakhar Shrivastav**. This repository is where I keep track of everything I work on during the **Capgemini – TIT training program** conducted by **BridgeLabz**.
+## 13. Exact Change Coin & Note Minimum Breakdown
 
-Instead of dumping everything into `main`, I'm organizing my work day by day using separate branches. Each day of training gets its own branch (`Day1`, `Day2`, and so on), so it's easy to see what I built and practiced on any given day.
+### Problem
 
-## Daily Progress
+**Scenario**  
+At Central Metro Vending, customers insert large notes and expect exact change in the fewest Indian notes/coins from Rs `500`, `200`, `100`, `50`, `20`, `10`, `5`, `2`, and `1`.  
+Compute change owed when a passenger pays Rs `2000` for a Rs `637` ticket and display the count of each note and coin handed back.
 
-| Day | Branch | What I Worked On |
-| :--- | :--- | :--- |
-| **Day 1** | [`Day1`](https://github.com/Icy-Bear/CG-TIT-Training/tree/Day1) | Core Java problem-solving — Income tax &amp; net take-home calculator ([`Main.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/Main.java)), zone-based shipping tariff calculator ([`Tariff.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/Tariff.java)), next date calculator with leap-year handling ([`NextDate.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/NextDate.java)), and smaller clock-hand angle calculator ([`ClockAngle.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/ClockAngle.java)) |
+1. **Change Owed:** Paid amount minus ticket fare.
+2. **Greedy Division:** Divide and take remainder sequentially from Rs `500` down to Re `1`.
 
-## How It's Organized
+**Problem Requirement**  
+Calculate exact change from Rs `2000` minus Rs `637` broken into standard Rupee denominations.
 
-- `main` holds this progress index and shared assets.
-- Each training day lives on its own branch (e.g., `Day1`) so every day's code stays clean and isolated.
-- As the training continues, I'll keep updating the table above with links to each new branch.
+**Sample Input**
+
+```text
+Paid: Rs 2000 | Ticket Fare: Rs 637
+```
+
+**Sample Output**
+
+```text
+Change Owed: Rs 1363
+500x2 | 200x1 | 100x1 | 50x1 | 10x1 | 2x1 | 1x1
+```
+
+### Solution
+
+→ View solution: [`ExactChange.java`](./ExactChange.java)
+
+---
+
+## 14. Train Arrival 24-Hour Time Addition With Day Wrap
+
+### Problem
+
+**Scenario**  
+Station announcer Meera adds a train's travel duration (in minutes) onto its departure time (24-hour `HH` and `MM`) to announce the exact arrival clock time and note how many days later it arrives.  
+Starting at `22:45` with a `195`-minute journey, compute exact arrival day offset and `HH:MM`.
+
+1. **Convert to Total Minutes:** `(hour * 60 + minute) + duration`.
+2. **Wrap Days:** Days ahead = `total / 1440`; remaining minutes split back into `HH` and `MM`.
+
+**Problem Requirement**  
+Add travel minutes onto a 24-hour departure time and compute arrival time and day rollover.
+
+**Sample Input**
+
+```text
+Departure: 22:45 | Travel Duration: 195 minutes
+```
+
+**Sample Output**
+
+```text
+Arrival Time: 02:00 (+1 day)
+```
+
+### Solution
+
+→ View solution: [`TrainArrival.java`](./TrainArrival.java)
 
 ---
 
