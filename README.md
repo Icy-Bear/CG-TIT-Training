@@ -7,7 +7,8 @@
 |  1  | [Spiral Clockwise 3x3 Warehouse Shelf Walk](#1-spiral-clockwise-3x3-warehouse-shelf-walk)     | [`SpiralWarehouseWalk.java`](./SpiralWarehouseWalk.java)     |
 |  2  | [Grid 90-Degree Clockwise Floor Plan Rotator](#2-grid-90-degree-clockwise-floor-plan-rotator) | [`GridClockwiseRotator.java`](./GridClockwiseRotator.java)   |
 |  3  | [Terrain Map Saddle-Point Lookout Spotter](#3-terrain-map-saddle-point-lookout-spotter)       | [`SaddlePointSpotter.java`](./SaddlePointSpotter.java)       |
-|  4  | [Number Triangle Pascal Rows Builder (5 Rows)](#4-number-triangle-pascal-rows-builder-5-rows) | [`PascalTriangleBuilder.java`](./PascalTriangleBuilder.java) |
+|  4  | [Number Triangle Pascal Rows Builder (5 Rows)](#4-number-triangle-pascal-rows-builder-5-rows) | [`PascalTriangle.java`](./PascalTriangle.java)               |
+|  5  | [Daily Profit Best Unbroken Streak Total](#5-daily-profit-best-unbroken-streak-total)         | [`MaxProfitStreak.java`](./MaxProfitStreak.java)             |
 
 ---
 
@@ -139,7 +140,39 @@ Rows: 5
 
 ### Solution
 
-→ View solution: [`PascalTriangleBuilder.java`](./PascalTriangle.java)
+→ View solution: [`PascalTriangle.java`](./PascalTriangle.java)
+
+---
+
+## 5. Daily Profit Best Unbroken Streak Total
+
+### Problem
+
+**Scenario**  
+Shop owner Harish records daily net profit/loss across 8 bumpy days: `[-2, 1, -3, 4, -1, 2, 1, -5]` hundreds. He wants to know the highest combined total earned across any single unbroken run of consecutive days.  
+Track current streak sum resetting to current day whenever adding yesterday makes things worse, keeping the all-time best streak seen.
+
+1. **Extend or Restart:** Choose `max(current day alone, running streak + current day)`.
+2. **Peak Total:** Save and print the maximum unbroken streak total.
+
+**Problem Requirement**  
+Find the largest sum earned across any contiguous stretch of daily profit/loss entries.
+
+**Sample Input**
+
+```text
+Daily Profit/Loss: [-2, 1, -3, 4, -1, 2, 1, -5]
+```
+
+**Sample Output**
+
+```text
+Best Unbroken Streak Total: 6
+```
+
+### Solution
+
+→ View solution: [`MaxProfitStreak.java`](./MaxProfitStreak.java)
 
 ---
 
