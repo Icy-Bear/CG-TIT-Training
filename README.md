@@ -6,6 +6,7 @@
 | :-: | :-------------------------------------------------------------------------------------- | :--------------------------------------------------- |
 |  1  | [Spiral Clockwise 3x3 Warehouse Shelf Walk](#1-spiral-clockwise-3x3-warehouse-shelf-walk) | [`SpiralWarehouseWalk.java`](./SpiralWarehouseWalk.java)   |
 |  2  | [Grid 90-Degree Clockwise Floor Plan Rotator](#2-grid-90-degree-clockwise-floor-plan-rotator) | [`GridClockwiseRotator.java`](./GridClockwiseRotator.java) |
+|  3  | [Terrain Map Saddle-Point Lookout Spotter](#3-terrain-map-saddle-point-lookout-spotter)         | [`SaddlePointSpotter.java`](./SaddlePointSpotter.java)     |
 
 ---
 
@@ -70,6 +71,38 @@ Rotated 90 Clockwise:[7, 4, 1][8, 5, 2][9, 6, 3]
 ### Solution
 
 → View solution: [`GridClockwiseRotator.java`](./GridClockwiseRotator.java)
+
+---
+
+## 3. Terrain Map Saddle-Point Lookout Spotter
+
+### Problem
+
+**Scenario**  
+Hiker Arjun searches a 3-by-3 elevation grid (`[[3,7,8],[9,11,13],[15,16,17]]`) for a special saddle lookout—a point that is strictly the lowest elevation in its own row AND simultaneously the highest elevation in its own column.  
+Check each row's minimum value and verify whether that exact cell is also the maximum in its column.
+
+1. **Dual Condition:** Cell must be minimum in its row and maximum in its column.
+2. **Output:** Print the value and 1-based row/column position.
+
+**Problem Requirement**  
+Find the saddle point (row minimum and column maximum) inside a 3-by-3 elevation grid.
+
+**Sample Input**
+
+```text
+Grid: [[3, 7, 8], [9, 11, 13], [15, 16, 17]]
+```
+
+**Sample Output**
+
+```text
+Saddle Point: 15 at (Row 3, Col 1)
+```
+
+### Solution
+
+→ View solution: [`SaddlePointSpotter.java`](./SaddlePointSpotter.java)
 
 ---
 
