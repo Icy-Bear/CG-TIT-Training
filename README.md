@@ -1,28 +1,42 @@
-<div align="center">
-  <a href="https://www.bridgelabz.com/">
-    <img src="assets/bridgelabz-logo.png" alt="BridgeLabz" width="240" />
-  </a>
-  <h1>CG-TIT Training — Daily Progress Log</h1>
-  <p>Personal training report &amp; daily practice repo by <strong>Prakhar Shrivastav</strong></p>
-</div>
+# Day 5 — Core Java Practice Problems
+
+[← Back to Main Progress Log](https://github.com/Icy-Bear/CG-TIT-Training/tree/main)
+
+|  #  | Problem                                                                                 | Solution File                                        |
+| :-: | :-------------------------------------------------------------------------------------- | :--------------------------------------------------- |
+|  1  | [Spiral Clockwise 3x3 Warehouse Shelf Walk](#1-spiral-clockwise-3x3-warehouse-shelf-walk) | [`SpiralWarehouseWalk.java`](./SpiralWarehouseWalk.java) |
 
 ---
 
-Hi, I'm **Prakhar Shrivastav**. This repository is where I keep track of everything I work on during the **Capgemini – TIT training program** conducted by **BridgeLabz**.
+## 1. Spiral Clockwise 3x3 Warehouse Shelf Walk
 
-Instead of dumping everything into `main`, I'm organizing my work day by day using separate branches. Each day of training gets its own branch (`Day1`, `Day2`, and so on), so it's easy to see what I built and practiced on any given day.
+### Problem
 
-## Daily Progress
+**Scenario**  
+Inside a 3-by-3 square shelf grid (`[[1,2,3],[4,5,6],[7,8,9]]`), inventory drone Zippy inspects every bin strictly along a clockwise inward spiral—top row left-to-right, right column top-to-bottom, bottom row right-to-left, left column bottom-to-top, then the center cell.  
+Track `top`, `bottom`, `left`, and `right` boundaries narrowing inward until every cell has been visited once.
 
-| Day | Branch | What I Worked On |
-| :--- | :--- | :--- |
-| **Day 1** | [`Day1`](https://github.com/Icy-Bear/CG-TIT-Training/tree/Day1) | Core Java problem-solving — Income tax &amp; net take-home calculator ([`Main.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/Main.java)), zone-based shipping tariff calculator ([`Tariff.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/Tariff.java)), next date calculator with leap-year handling ([`NextDate.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/NextDate.java)), and smaller clock-hand angle calculator ([`ClockAngle.java`](https://github.com/Icy-Bear/CG-TIT-Training/blob/Day1/ClockAngle.java)) |
+1. **Boundary Shrink:** Sweep top row (`top++`), right col (`right--`), bottom row (`bottom--`), left col (`left++`).
+2. **Output:** Print all 9 visited bin numbers in spiral order.
 
-## How It's Organized
+**Problem Requirement**  
+Visit and print every cell of a 3-by-3 grid in clockwise inward spiral order.
 
-- `main` holds this progress index and shared assets.
-- Each training day lives on its own branch (e.g., `Day1`) so every day's code stays clean and isolated.
-- As the training continues, I'll keep updating the table above with links to each new branch.
+**Sample Input**
+
+```text
+3x3 Grid: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+```
+
+**Sample Output**
+
+```text
+Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
+```
+
+### Solution
+
+→ View solution: [`SpiralWarehouseWalk.java`](./SpiralWarehouseWalk.java)
 
 ---
 
