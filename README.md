@@ -2,11 +2,12 @@
 
 [← Back to Main Progress Log](https://github.com/Icy-Bear/CG-TIT-Training/tree/main)
 
-|  #  | Problem                                                                                 | Solution File                                        |
-| :-: | :-------------------------------------------------------------------------------------- | :--------------------------------------------------- |
-|  1  | [Spiral Clockwise 3x3 Warehouse Shelf Walk](#1-spiral-clockwise-3x3-warehouse-shelf-walk) | [`SpiralWarehouseWalk.java`](./SpiralWarehouseWalk.java)   |
-|  2  | [Grid 90-Degree Clockwise Floor Plan Rotator](#2-grid-90-degree-clockwise-floor-plan-rotator) | [`GridClockwiseRotator.java`](./GridClockwiseRotator.java) |
-|  3  | [Terrain Map Saddle-Point Lookout Spotter](#3-terrain-map-saddle-point-lookout-spotter)         | [`SaddlePointSpotter.java`](./SaddlePointSpotter.java)     |
+|  #  | Problem                                                                                       | Solution File                                                |
+| :-: | :-------------------------------------------------------------------------------------------- | :----------------------------------------------------------- |
+|  1  | [Spiral Clockwise 3x3 Warehouse Shelf Walk](#1-spiral-clockwise-3x3-warehouse-shelf-walk)     | [`SpiralWarehouseWalk.java`](./SpiralWarehouseWalk.java)     |
+|  2  | [Grid 90-Degree Clockwise Floor Plan Rotator](#2-grid-90-degree-clockwise-floor-plan-rotator) | [`GridClockwiseRotator.java`](./GridClockwiseRotator.java)   |
+|  3  | [Terrain Map Saddle-Point Lookout Spotter](#3-terrain-map-saddle-point-lookout-spotter)       | [`SaddlePointSpotter.java`](./SaddlePointSpotter.java)       |
+|  4  | [Number Triangle Pascal Rows Builder (5 Rows)](#4-number-triangle-pascal-rows-builder-5-rows) | [`PascalTriangleBuilder.java`](./PascalTriangleBuilder.java) |
 
 ---
 
@@ -103,6 +104,42 @@ Saddle Point: 15 at (Row 3, Col 1)
 ### Solution
 
 → View solution: [`SaddlePointSpotter.java`](./SaddlePointSpotter.java)
+
+---
+
+## 4. Number Triangle Pascal Rows Builder (5 Rows)
+
+### Problem
+
+**Scenario**  
+Math teacher Anita draws 5 symmetrical rows of Pascal's counting triangle on the chalkboard: Row 1 is `[1]`, Row 2 is `[1, 1]`, Row 3 is `[1, 2, 1]`, and every inner entry equals the sum of the two entries directly above it.  
+Construct all 5 rows neatly and display each row.
+
+1. **Outer Edges:** Every row starts and ends with `1`.
+2. **Inner Rule:** Entry `(r, c)` equals `(r-1, c-1)` plus `(r-1, c)`.
+
+**Problem Requirement**  
+Generate and print the first 5 rows of Pascal's number triangle.
+
+**Sample Input**
+
+```text
+Rows: 5
+```
+
+**Sample Output**
+
+```text
+1
+1 1
+1 2 1
+1 3 3 1
+1 4 6 4 1
+```
+
+### Solution
+
+→ View solution: [`PascalTriangleBuilder.java`](./PascalTriangle.java)
 
 ---
 
